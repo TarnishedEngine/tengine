@@ -1,9 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TarnishedEngine/media/main/png/tengine/tengine-text-white-4096.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TarnishedEngine/media/main/png/tengine/tengine-text-black-4096.png">
-  <img alt="TarnishedEngine text">
-</picture>
+**ARCHIVE !!**
 
-
-### TarnishedEngine cross-platform test status
-![Build status icon](https://github.com/tarnishedEngine/tengine/actions/workflows/matrix-test.yml/badge.svg)
+This is an archive of old tengine code, before the restructure.
+It's kept here for reference, do not modify anything here.
